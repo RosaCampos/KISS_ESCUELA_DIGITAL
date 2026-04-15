@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KISS - Escuela Digital</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        body {
+            background-color: #0c1c4e; 
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column; 
+            color: white;
+            overflow-x: hidden; 
+        }
+
+        .header-dental {
+            background-color: #0c1c4e;
+            color: #ffffff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 60px;
+            width: 100%;
+            z-index: 10; 
+        }
+
+        .logo-container h1 { font-size: 1.5rem; }
+        
+        .navegacion ul { display: flex; list-style: none; gap: 12px; }
+        .navegacion ul li a {
+            color: white;
+            text-decoration: none;
+            border: 2px solid white;
+            padding: 8px 25px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+        .navegacion ul li a:hover { background: white; color: #0c1c4e; }
+
+        .main-content {
+            flex: 1; 
+            display: flex;
+            width: 100%;
+            
+            background: linear-gradient(rgba(12, 28, 78, 0.6), rgba(12, 28, 78, 0.6)), 
+                        url('imagenes/fondo.jpeg') no-repeat center center; 
+            background-size: cover; 
+            background-attachment: scroll; 
+        }
+
+        /* Lado Izquierdo (Texto) */
+        .left-panel {
+            width: 50%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .logo-kiss { width: 160px; margin-bottom: 20px; }
+        .left-panel h2 { font-size: 2.5rem; margin-bottom: 15px; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+        .left-panel p { 
+            font-size: 1.1rem; 
+            background: rgba(12, 28, 78, 0.7); 
+            padding: 10px; 
+            max-width: 400px;
+        }
+
+
+        .right-panel {
+            width: 50%;
+            background-color: rgba(15, 45, 80, 0.589); 
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 40px;
+        }
+
+        .form-title {
+            
+            color: white;
+            padding: 5px 20px;
+            font-weight: bold;
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+        }
+
+        form { width: 100%; max-width: 400px; }
+
+        .input-group { margin-bottom: 15px; display: flex; flex-direction: column; }
+        .input-group label {
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 5px;
+            color: #ffffff;
+        }
+
+        input, select {
+            padding: 12px;
+            border: none;
+            border-radius: 2px;
+            background-color: white;
+            color: #333;
+            font-size: 1rem;
+            outline: none;
+        }
+
+        .btn-submit {
+            width: 100%;
+            padding: 15px;
+            background-color: #1e3a8a;
+            color: white;
+            border: 1px solid white;
+            font-weight: 700;
+            text-transform: uppercase;
+            cursor: pointer;
+            margin-top: 10px;
+            transition: 0.3s;
+        }
+
+        .btn-submit:hover { background-color: #2563eb; }
+
+.barra-final-simple {
+    background-color: #2c344d;
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 20px 80px; 
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+
+.redes-sociales {
+    display: flex;
+    gap: 30px; 
+}
+
+.redes-sociales a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: bold;
+    transition: transform 0.2s;
+}
+
+.redes-sociales a:hover {
+    transform: scale(1.1);
+    opacity: 0.8;
+}
+        @media (max-width: 800px) {
+            .main-content { flex-direction: column; background-attachment: scroll; } 
+            .left-panel, .right-panel { width: 100%; padding: 60px 20px; }
+            .header-dental { flex-direction: column; padding: 20px; gap: 15px; }
+            .barra-final-simple { flex-direction: column; gap: 10px; text-align: center; padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header-dental">
+        <div class="logo-container">
+            <h1>KISS Digital</h1>
+        </div>
+        <nav class="navegacion">
+            <ul>
+                <li><a href="index.html">Inicios</a></li>
+                <li><a href="#">Nosotros</a></li>
+                <li><a href="#">Ubicación</a></li>
+                <li><a href="#">Licenciaturas</a></li>
+                <li><a href="#">Contactanos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <div class="left-panel">
+            <img src="imagenes/logo.png" alt="Logo KISS" class="logo-kiss">
+            <h2>Escuela Digital</h2>
+            <p>Formando profesionales en tecnología, diseño y desarrollo digital. Inscríbete a nuestros programas académicos.</p>
+        </div>
+
+        <div class="right-panel">
+            <div class="form-title">Formulario de Registro</div>
+            
+            <form id="formKISS">
+                <div class="input-group">
+                    <label>Nombre</label>
+                    <input type="text" id="nombre" required>
+                </div>
+                <div class="input-group">
+                    <label>Apellidos</label>
+                    <input type="text" id="apellidos" required>
+                </div>
+                <div class="input-group">
+                    <label>Teléfono</label>
+                    <input type="tel" id="telefono" required>
+                </div>
+                <div class="input-group">
+                    <label>Correo Electrónico</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="input-group">
+                    <label>Carrera</label>
+                    <select id="carrera">
+                        <option value="Diseño Gráfico Digital">Diseño Gráfico Digital</option>
+                        <option value="Desarrollo Web">Desarrollo Web</option>
+                        <option value="Marketing">Marketing Digital</option>
+                    </select>
+                </div>
+                
+                <button type="submit" class="btn-submit">Enviar Registro</button>
+                <div id="mensaje"></div>
+            </form>
+        </div>
+    </main>
+
+    <footer class="barra-final-simple">
+        <div class="copyright">&copy; 2026 KISS Escuela Digital</div>
+        <div class="redes-sociales">
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+        </div>
+    </footer>
+
+    <script>
+        const url = "https://script.google.com/macros/s/AKfycbzGcmDAAy6AnX6-9wU-47n4xmWGPRWzuPZA8e2NuwPV427RnfOdnNRB78Xz5-022uMt8A/exec";
+
+        document.getElementById("formKISS").addEventListener("submit", function(e){
+            e.preventDefault();
+            const btn = document.querySelector(".btn-submit");
+            const msj = document.getElementById("mensaje");
+            btn.disabled = true;
+            msj.innerText = "Enviando registro...";
+
+            const datos = {
+                nombre: document.getElementById("nombre").value,
+                apellidos: document.getElementById("apellidos").value,
+                telefono: document.getElementById("telefono").value,
+                email: document.getElementById("email").value,
+                carrera: document.getElementById("carrera").value
+            };
+
+            fetch(url, {
+                method: "POST",
+                mode: "no-cors",
+                body: JSON.stringify(datos)
+            })
+            .then(() => {
+                msj.innerText = "¡Registro enviado correctamente!";
+                document.getElementById("formKISS").reset();
+                btn.disabled = false;
+            })
+            .catch(err => {
+                msj.innerText = "Error al conectar con el servidor.";
+                btn.disabled = false;
+            });
+        });
+
+    </script>
+</body>
+</html>
